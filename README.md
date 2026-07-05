@@ -6,6 +6,10 @@ Socratic is a single-user web app for examining your own thinking. You submit a 
 
 It is built on a simple premise: *a beautiful sentence is not a sound argument.* The AI never lectures and never moralizes. It asks the single sharpest question it can, holds you to your answer, and refuses to be seduced by eloquence.
 
+![Socratic passcode screen](docs/screenshots/login.jpg)
+
+![Socratic debate interface](docs/screenshots/debate.png)
+
 ---
 
 ## What it does
